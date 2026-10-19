@@ -3,7 +3,7 @@
 **Status:** Published
 **Author:** Craig Ellrod
 **Date:** Sept 17, 2026
-**License:** CC BY-ND 4.0
+**License:** Apache License 2.0
 
 ## Cite as
 
