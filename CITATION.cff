@@ -19,7 +19,7 @@ preferred-citation:
   year: 2026
   month: 9
   publisher:
-    name: "Proof Economy Standards Alliance (PESA)"
+    name: "Zenodo"
   doi: 10.5281/zenodo.22821379
   url: "https://github.com/proofprotocol/Fidelity-at-Capture"
   license: Apache-2.0
