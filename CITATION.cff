@@ -22,6 +22,6 @@ preferred-citation:
     name: "Zenodo"
   doi: 10.5281/zenodo.22821379
   url: "https://github.com/proofprotocol/Fidelity-at-Capture"
-  license: Apache-2.0
-license: Apache-2.0
+  license: CC-BY-4.0
+license: CC-BY-4.0
 license-url: "LICENSE.md"
